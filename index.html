@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>2027년도 부산시 예산안 | 인터랙티브 시각화 브리핑</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+
+  <!-- Sticky Topbar -->
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a href="#overview" class="brand">
+        <span class="brand-bar"></span>
+        <span>부산광역시 2027 예산안</span>
+        <span class="brand-sub">19조 3,513억 원</span>
+      </a>
+
+      <nav class="nav-links" aria-label="섹션 이동">
+        <a href="#overview" class="active">개요 · 영상</a>
+        <a href="#revenue">재원 분석</a>
+        <a href="#portfolio">4대 중점분야</a>
+        <a href="#changes">체감지표 · 신규사업</a>
+      </nav>
+
+      <div class="topbar-actions">
+        <a href="./11-9(월) 보도자료_요약_시각화.pdf" download="11-9(월) 보도자료_요약_시각화.pdf" class="btn btn-primary">
+          <span>⬇</span> 요약 PDF 다운로드
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="deck-container">
+
+    <!-- SLIDE 1: Hero Cover + Motion Graphic Video + 4 KPIs -->
+    <section id="overview" class="slide-section">
+      <div class="slide-chrome">
+        <span class="section-tag">OVERVIEW &amp; MOTION GRAPHIC</span>
+        <span class="slide-meta">부산광역시 보도자료 시각화 리포트 · 2026. 11. 9. 배포</span>
+      </div>
+
+      <div class="hero-grid">
+        <div class="hero-left">
+          <div>
+            <div class="hero-badges">
+              <span class="pill pill-dark">2026. 11. 11. 시의회 제출</span>
+              <span class="pill pill-primary">2027 본예산안 +7.9%</span>
+              <span class="pill pill-soft">예산담당관 예산총괄팀</span>
+            </div>
+
+            <h1 class="hero-title" style="margin-top: 16px;">
+              19조 3,513억 원
+              <span>미래 대전환의 중심, 해양수도 부산</span>
+            </h1>
+
+            <p class="hero-subtitle" style="margin-top: 14px;">
+              전년 당초예산(17조 9,311억 원) 대비 <strong>1조 4,202억 원(+7.9%)</strong> 확대 편성 —
+              안정적 재정 기조 아래 <strong>해양수도·AI·관광·생활체육·복지</strong> 등 핵심 분야에 전략적 재정투자를 확대하고 관리채무비율은 적정 수준으로 유지했습니다.
+            </p>
+          </div>
+
+          <div class="hero-meta-row">
+            <span><strong>일반회계:</strong> 15조 5,276억 원 (80.2%)</span>
+            <span>|</span>
+            <span><strong>특별회계:</strong> 3조 8,237억 원 (19.8%)</span>
+            <span>|</span>
+            <span><strong>4대 중점분야:</strong> 12조 8,180억 원 (66.2%)</span>
+          </div>
+
+          <div class="hero-cta-row">
+            <a href="./11-9(월) 보도자료_요약_시각화.pdf" download="11-9(월) 보도자료_요약_시각화.pdf" class="btn btn-primary">
+              ⬇ 요약 PDF 다운로드 (8쪽)
+            </a>
+            <a href="./11-9(월) 보도자료_요약_시각화.pdf" target="_blank" rel="noopener" class="btn btn-outline">
+              ↗ 새 창에서 PDF 보기
+            </a>
+            <a href="#portfolio" class="btn btn-dark">
+              4대 중점분야 탐색하기 →
+            </a>
+          </div>
+        </div>
+
+        <!-- Motion Graphic Video Player -->
+        <div class="hero-right-panel">
+          <div class="video-header">
+            <h3>🎬 2027 부산시 예산안 모션그래픽</h3>
+            <span class="video-badge">MP4 브리핑</span>
+          </div>
+          <div class="video-wrapper">
+            <video id="briefingVideo" controls preload="metadata" playsinline>
+              <source src="./11-9(월) 보도자료_모션그래픽.mp4" type="video/mp4" />
+              브라우저가 HTML5 비디오 재생을 지원하지 않습니다.
+            </video>
+          </div>
+          <div class="video-caption">
+            <span>파일: 11-9(월) 보도자료_모션그래픽.mp4</span>
+            <a href="./11-9(월) 보도자료_모션그래픽.mp4" download="11-9(월) 보도자료_모션그래픽.mp4" style="color:#FFFFFF; font-weight:700; text-decoration:underline;">
+              영상 다운로드
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 4 KPI Cards -->
+      <div class="kpi-grid">
+        <div class="kpi-card">
+          <div class="kpi-label">2027년 총 예산 규모</div>
+          <div class="kpi-value">19조 3,513억</div>
+          <div class="kpi-delta">▲ +1조 4,202억 (+7.9%)</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label">일반회계 (80.2%)</div>
+          <div class="kpi-value">15조 5,276억</div>
+          <div class="kpi-delta">▲ +1조 1,230억 (+7.8%)</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label">특별회계 (19.8%)</div>
+          <div class="kpi-value">3조 8,237억</div>
+          <div class="kpi-delta">▲ +2,972억 (+8.4%)</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label">4대 중점 분야 합계</div>
+          <div class="kpi-value">12조 8,180억</div>
+          <div class="kpi-delta">전체 예산안의 66.2% 집중 투자</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 2: Revenue & Accounting Structure (PART 1) -->
+    <section id="revenue" class="slide-section">
+      <div class="slide-chrome">
+        <span class="section-tag">PART 1 · BUDGET &amp; REVENUE STRUCTURE</span>
+        <span class="slide-meta">회계별 총괄 및 세입·재원별 구조 분석</span>
+      </div>
+
+      <h2 class="slide-headline">세입·재원별 규모 및 회계 구조 비교</h2>
+      <p class="slide-desc">국고보조금(+10.1%)과 지방교부세(+28.2%) 등 이전재원 증가가 전체 예산 성장을 견인했습니다. 탭을 전환해 데이터를 비교해 보세요.</p>
+
+      <div class="tab-bar" role="tablist">
+        <button class="tab-btn active" data-revtab="source">재원별 세입 구조 (6개 항목)</button>
+        <button class="tab-btn" data-revtab="account">회계별 총괄 규모</button>
+      </div>
+
+      <div class="chart-grid-2">
+        <div class="content-card">
+          <div class="card-title">
+            <span id="revDonutTitle">2027년 재원별 구성 비중</span>
+            <span class="unit">(단위: 억 원)</span>
+          </div>
+          <div class="donut-layout" id="revDonutContainer"></div>
+        </div>
+
+        <div class="content-card">
+          <div class="card-title">
+            <span id="revBarTitle">2026 → 2027 증감액 및 증감률</span>
+            <span class="unit">(단위: 억 원)</span>
+          </div>
+          <div class="bar-list" id="revBarContainer"></div>
+        </div>
+      </div>
+
+      <div class="table-wrap">
+        <table class="data-table" id="revTable"></table>
+      </div>
+    </section>
+
+    <!-- SLIDE 3: 4 Focus Areas & 16 Tasks (PART 2 & PART 3) -->
+    <section id="portfolio" class="slide-section">
+      <div class="slide-chrome">
+        <span class="section-tag">PART 2 &amp; 3 · 4 STRATEGIC FOCUS AREAS</span>
+        <span class="slide-meta">4대 중점 투자 분야 및 16대 추진과제 인터랙티브 탐색</span>
+      </div>
+
+      <h2 class="slide-headline">4대 중점 투자 분야별 상세 포트폴리오</h2>
+      <p class="slide-desc">아래 4대 분야 카드를 클릭하면 해당 분야의 과제별 비중, 핵심사업 Top 예산, 4대 추진과제 세부 내역이 전환됩니다.</p>
+
+      <div class="focus-selector" id="focusSelector"></div>
+
+      <div class="chart-grid-2">
+        <div class="content-card">
+          <div class="card-title">
+            <span id="focusDonutTitle">4대 과제별 비중 및 전년 대비 증가</span>
+            <span class="unit">(단위: 억 원)</span>
+          </div>
+          <div class="donut-layout" id="focusDonutContainer"></div>
+        </div>
+
+        <div class="content-card">
+          <div class="card-title">
+            <span id="focusBarTitle">주요 핵심사업 예산 Top</span>
+            <span class="unit">(단위: 억 원)</span>
+          </div>
+          <div class="bar-list" id="focusBarContainer"></div>
+        </div>
+      </div>
+
+      <div id="focusSpecialStrip"></div>
+
+      <div class="task-grid" id="taskGrid"></div>
+    </section>
+
+    <!-- SLIDE 4: Citizen Indicators (Before -> After) & New/Major Projects Explorer (PART 4) -->
+    <section id="changes" class="slide-section">
+      <div class="slide-chrome">
+        <span class="section-tag">PART 4 · CITIZEN IMPACT &amp; KEY PROJECTS</span>
+        <span class="slide-meta">2027년 달라지는 시민 체감 지표 및 핵심 사업 검색</span>
+      </div>
+
+      <h2 class="slide-headline">2027년 달라지는 시민 체감 지표 (Before → After)</h2>
+      <p class="slide-desc">복지·보육·청년·교통·친환경 분야의 핵심 제도 개선 10대 변화를 한눈에 확인하세요.</p>
+
+      <div class="ba-grid" id="baGrid"></div>
+
+      <div style="margin-top: 34px; padding-top: 24px; border-top: 1px solid var(--border-subtle);">
+        <h3 class="slide-headline" style="font-size: 20px;">분야별 핵심 사업 및 신규사업 탐색기</h3>
+        <p class="slide-desc" style="margin-bottom: 14px;">분야·변경유형·키워드로 2027년 달라지는 주요 핵심사업을 실시간으로 필터링해 보세요.</p>
+
+        <div class="filter-bar">
+          <input type="text" id="projSearch" class="search-input" placeholder="사업명 또는 세부내용 검색 (예: AI, 청년, 어린이, 북극항로, 패스)..." />
+          <select id="projFocusFilter" class="select-filter">
+            <option value="ALL">전체 분야 (4대 분야)</option>
+            <option value="해양수도">① 세계를 연결하는 해양수도</option>
+            <option value="혁신경제">② 미래를 열어가는 혁신경제도시</option>
+            <option value="균형성장">③ 어디나 살기좋은 균형성장도시</option>
+            <option value="시민행복">④ 모두가 건강한 시민행복도시</option>
+          </select>
+          <select id="projTypeFilter" class="select-filter">
+            <option value="ALL">전체 유형</option>
+            <option value="신규">신규</option>
+            <option value="확대">확대</option>
+            <option value="마무리">마무리</option>
+            <option value="계속">계속</option>
+            <option value="변경">변경</option>
+          </select>
+        </div>
+
+        <div class="table-wrap">
+          <table class="data-table" id="projExplorerTable"></table>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bottom Callout Banner (DESIGN.md) -->
+    <section class="bottom-callout">
+      <div class="callout-quote">
+        <h3>💬 전재수 부산시장 메시지 요약 (2026. 11. 11. 부산시의회 제출)</h3>
+        <p>
+          “2027년 예산안은 해양수도 부산의 미래 대전환을 본격화하는 첫걸음으로, 시정의 변화와 성과를 시민들이 체감할 수 있도록 역점사업들을 충실히 담았습니다.
+          시민들께서 주신 소중한 재원이 부산의 새로운 미래를 여는 데 알뜰히 쓰이도록 하겠으며, ‘해양수도 부산’ 도약의 초석을 다져 나가겠습니다.”
+        </p>
+      </div>
+      <div>
+        <a href="./11-9(월) 보도자료_요약_시각화.pdf" download="11-9(월) 보도자료_요약_시각화.pdf" class="btn btn-white">
+          ⬇ 요약 리포트 PDF 저장
+        </a>
+      </div>
+    </section>
+
+    <footer class="footer-note">
+      출처: 부산광역시 보도자료 「부산시, 2027년 예산안 19조 3,513억 원 편성」 (2026. 11. 9.) · Clean Tech Cobalt Design System 적용
+    </footer>
+
+  </main>
+
+  <script src="./app.js"></script>
+</body>
+</html>
